@@ -1,4 +1,4 @@
-# PromoFinder AI — Kuku AI Generalist, Problem 1
+# PromoFinder AI 
 
 A rules-first prototype that finds and ranks candidate 20–60-second promotional segments in timestamped microdrama screenplays.
 
@@ -53,7 +53,3 @@ This measures overlap with the supplied human labels; it is not audience-perform
 - Cross-episode montage suggestions are experimental chronological combinations and require editorial review for narrative continuity and spoiler risk.
 - The baseline has not yet been validated against completed human labels or live audience results.
 - The baseline execution did not call an external AI model; the model adapter is optional and must be configured before use.
-
-## Confidentiality
-
-This public repository contains code and instructions only. Do not upload Kuku's screenplay input pack, screenplay excerpts, raw output files containing transcript excerpts, API keys or other confidential materials to a public repository. Submit raw outputs separately through the authorised assignment submission channel.
