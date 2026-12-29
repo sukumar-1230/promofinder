@@ -1,5 +1,5 @@
 # ============================================================
-# PROMOFINDER AI v3 — KUKU AI GENERALIST, PROBLEM 1
+# PROMOFINDER AI
 # Single-cell Kaggle implementation
 # - Finds timestamped screenplay files automatically
 # - Derives cast from each episode (no show-specific names)
